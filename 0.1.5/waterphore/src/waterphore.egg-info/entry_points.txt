@@ -1,0 +1,2 @@
+[console_scripts]
+waterphore = waterphore.cli:main
