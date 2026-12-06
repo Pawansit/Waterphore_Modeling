@@ -1,15 +1,9 @@
 # waterphore
 
 Crystal Water/Fragment Ensemble-based Pharmacophore (CWFEP, "Waterphore") workflow for
-SARS-CoV-2 main protease, packaged from the analysis scripts for
+SARS-CoV-2 main protease, 
 
-> Kumar P., Mohanty D. *Development of a Novel Pharmacophore Model Guided by the Ensemble of
-> Waters and Small Molecule Fragments Bound to SARS-CoV-2 Main Protease.* Mol. Inf. 2022, 41, 2100178.
-> doi:10.1002/minf.202100178
-
-Structures are downloaded from the **IBDC ISDA API** (mmCIF), not RCSB.
-Discovery Studio, GRID and Chimera are replaced by open-source equivalents (Biopython, SciPy, RDKit),
-so the package reproduces the *methodology*, not the paper's exact numbers.
+Structures are downloaded from the **IBDC ISDA API** (mmCIF).
 
 ## Install
 
@@ -92,11 +86,6 @@ Useful options: `--reference 5R8T`, `--reference-chain A`, `--binding-site-cente
 `--radius 8.0`, `--min-surface-distance 1.5`, `--hbond-max-distance 3.5`, `--cluster-cutoff 2.2`,
 `--displacement-cutoff 2.5`, `--contact-cutoff 4.0`, `--no-ccd`, `--skip-inhibitors`, `--illustrative`.
 
-## Walkthrough notebook
-
-`notebooks/waterphore_analysis.ipynb` runs every step by calling the backend functions one at a time
-(download, alignment, water filters, clustering, fragment annotation, inhibitor mapping, metrics), with a
-cross-check against `run_pipeline`. Set the configuration cell and run it top to bottom.
 
 ## 3D views of the output files (MolViewSpec)
 
